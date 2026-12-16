@@ -1,6 +1,6 @@
 {
   "name": "kalman",
-  "description": "Daily-maintained, sourced field briefs your agent reads before it works: Software Factories, Macro Market Analysis, Cryptography at Risk, Growth Marketing, New York Giants, Paid media on Google, Meta and LinkedIn, Peptides and Metabolic Medicine.",
+  "description": "Daily-maintained, sourced field briefs your agent reads before it works: Software Factories, Macro Market Analysis, Cryptography at Risk, AI Regulation and Compliance, AI Coding Tools Market, Coding Agents, Growth Marketing, LLM Models and API Pricing, MCP, Skills and Agent Context, New York Giants, Paid media on Google, Meta and LinkedIn, Peptides and Metabolic Medicine.",
   "owner": {
     "name": "Kalman",
     "url": "https://kalman.sh"
@@ -9,7 +9,7 @@
     {
       "name": "kalman",
       "source": "./plugins/kalman",
-      "description": "Daily-maintained, sourced field briefs your agent reads before it works: Software Factories, Macro Market Analysis, Cryptography at Risk, Growth Marketing, New York Giants, Paid media on Google, Meta and LinkedIn, Peptides and Metabolic Medicine."
+      "description": "Daily-maintained, sourced field briefs your agent reads before it works: Software Factories, Macro Market Analysis, Cryptography at Risk, AI Regulation and Compliance, AI Coding Tools Market, Coding Agents, Growth Marketing, LLM Models and API Pricing, MCP, Skills and Agent Context, New York Giants, Paid media on Google, Meta and LinkedIn, Peptides and Metabolic Medicine."
     }
   ]
 }

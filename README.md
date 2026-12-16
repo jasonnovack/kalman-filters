@@ -32,7 +32,12 @@ session.
 | [Software Factories](https://kalman.sh/f/software-factories/) | planning or reviewing agentic software work | `kalman-software-factories` |
 | [Macro Market Analysis](https://kalman.sh/f/macro-market-analysis/) | forming or reviewing a view on the economy or markets: rates, inflation, credit, the dollar or the AI investment cycle | `kalman-macro-market-analysis` |
 | [Cryptography at Risk](https://kalman.sh/f/cryptography-at-risk/) | choosing, reviewing or migrating cryptography, or judging how exposed a system is to AI or quantum attacks | `kalman-cryptography-at-risk` |
+| [AI Regulation and Compliance](https://kalman.sh/f/ai-regulation-and-compliance/) | scoping, building or launching an AI feature, or reviewing an AI compliance program | `kalman-ai-regulation-and-compliance` |
+| [AI Coding Tools Market](https://kalman.sh/f/ai-coding-tools-market/) | judging a claim, deal or pricing decision in the AI coding tools market | `kalman-ai-coding-tools-market` |
+| [Coding Agents](https://kalman.sh/f/coding-agents/) | choosing, configuring or troubleshooting a coding agent for day-to-day development | `kalman-coding-agents` |
 | [Growth Marketing](https://kalman.sh/f/growth-marketing/) | planning or reviewing how an online product gets its first users and revenue, especially with AI agents | `kalman-growth-marketing` |
+| [LLM Models and API Pricing](https://kalman.sh/f/llm-models-and-api-pricing/) | choosing, switching or budgeting an LLM or API model for a product or agent | `kalman-llm-models-and-api-pricing` |
+| [MCP, Skills and Agent Context](https://kalman.sh/f/mcp-skills-and-agent-context/) | choosing how to give an agent tools, skills, instructions or context, or vetting what it installs | `kalman-mcp-skills-and-agent-context` |
 | [New York Giants](https://kalman.sh/f/giants-football/) | forming or reviewing a view on the Giants' quarterback, coaching, roster, cap or draft decisions | `kalman-giants-football` |
 | [Paid media on Google, Meta and LinkedIn](https://kalman.sh/f/paid-media-on-google-meta-and-linkedin/) | planning, auditing or explaining paid media spend on Google Ads, Meta or LinkedIn | `kalman-paid-media-on-google-meta-and-linkedin` |
 | [Peptides and Metabolic Medicine](https://kalman.sh/f/peptides-and-metabolic-medicine/) | advising on, researching or writing about GLP-1 drugs, research peptides or compounding | `kalman-peptides-and-metabolic-medicine` |
