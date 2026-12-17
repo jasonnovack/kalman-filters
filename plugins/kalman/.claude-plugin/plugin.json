@@ -1,7 +1,7 @@
 {
   "name": "kalman",
   "description": "Daily-maintained, sourced field briefs your agent reads before it works: Software Factories, Macro Market Analysis, Cryptography at Risk, AI Regulation and Compliance, AI Coding Tools Market, Coding Agents, Growth Marketing, LLM Models and API Pricing, MCP, Skills and Agent Context, New York Giants, Paid media on Google, Meta and LinkedIn, Peptides and Metabolic Medicine.",
-  "version": "2026.12.16",
+  "version": "2026.12.17",
   "author": {
     "name": "Jason Novack",
     "url": "https://kalman.sh"
